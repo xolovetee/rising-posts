@@ -5,7 +5,7 @@ description: Finds blog posts and pages Google is suddenly showing to more peopl
 
 # Rising Posts
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=rising-posts).
 
 Google often starts showing a post more before the clicks arrive. That's the best time to update it. This finds those posts every week.
 

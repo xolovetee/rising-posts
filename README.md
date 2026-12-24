@@ -57,10 +57,10 @@ It's for business owners who have a blog.
 
 That's a great question for Friday Strategy Sips. It's my free live business consulting call, every Friday at 6:30 pm ET, so bring the post and ask me what should come next.
 
-**[Save my seat](https://xolovetee.com/friday-sips/)**
+**[Save my seat](https://xolovetee.com/friday-sips/?utm_source=github&utm_medium=readme&utm_campaign=rising-posts)**
 
 ## License
 
 Free to use, change and share with my name on it. It's not for resale, and the full terms are in the [license](LICENSE).
 
-Built by [Tee](https://xolovetee.com/about/), AI + Business Growth Consultant. You can also hire the AI employees I train in [The AI Office](https://xolovetee.com/hire-ai-employees/).
+Built by [Tee](https://xolovetee.com/about/?utm_source=github&utm_medium=readme&utm_campaign=rising-posts), AI + Business Growth Consultant. You can also hire the AI employees I train in [The AI Office](https://xolovetee.com/hire-ai-employees/?utm_source=github&utm_medium=readme&utm_campaign=rising-posts).
